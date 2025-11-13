@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Video Analyzer",
+  "description": "An application that uses Gemini to analyze video content for key information and provides up-to-date answers on related topics using Google Search grounding.",
+  "requestFramePermissions": []
+}
